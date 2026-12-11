@@ -315,6 +315,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Hard/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -769,6 +770,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [3643-flip-square-submatrix-vertically](https://github.com/ankit485803/CP_LeetHub/tree/main/3643-flip-square-submatrix-vertically/) | Easy |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Hard/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
