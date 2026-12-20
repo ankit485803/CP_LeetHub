@@ -77,6 +77,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [2089-find-target-indices-after-sorting-array](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2121-intervals-between-identical-elements](https://github.com/ankit485803/CP_LeetHub/tree/main/2121-intervals-between-identical-elements/) | Medium |
 | [2126-destroying-asteroids](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/2126-destroying-asteroids/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -819,6 +820,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2751-robot-collisions](https://github.com/ankit485803/CP_LeetHub/tree/main/2751-robot-collisions/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -1001,4 +1003,8 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Hard/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/2104-sum-of-subarray-ranges/) | Medium |
 <!---LeetCode Topics End-->
