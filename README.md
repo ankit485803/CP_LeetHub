@@ -635,6 +635,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/0029-divide-two-integers/) | Medium |
 | [0048-rotate-image](https://github.com/ankit485803/CP_LeetHub/tree/main/0048-rotate-image/) | Medium |
+| [0319-bulb-switcher](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/0319-bulb-switcher/) | Medium |
 | [0396-rotate-function](https://github.com/ankit485803/CP_LeetHub/tree/main/0396-rotate-function/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -1009,4 +1010,8 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/2104-sum-of-subarray-ranges/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
