@@ -165,6 +165,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/ankit485803/CP_LeetHub/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Hard/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3861-minimum-capacity-box](https://github.com/ankit485803/CP_LeetHub/tree/main/3861-minimum-capacity-box/) | Easy |
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ankit485803/CP_LeetHub/tree/main/3868-minimum-cost-to-equalize-arrays-using-swaps/) | Medium |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
@@ -356,6 +357,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [3614-process-string-with-special-operations-ii](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Hard/3614-process-string-with-special-operations-ii/) | Hard |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/ankit485803/CP_LeetHub/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3838-weighted-word-mapping/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -475,6 +477,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/ankit485803/CP_LeetHub/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/ankit485803/CP_LeetHub/tree/main/3741-minimum-distance-between-three-equal-elements-ii/) | Medium |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/ankit485803/CP_LeetHub/tree/main/3761-minimum-absolute-distance-between-mirror-pairs/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/ankit485803/CP_LeetHub/tree/main/3868-minimum-cost-to-equalize-arrays-using-swaps/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -756,6 +759,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3886-sum-of-sortable-integers](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Hard/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Counting
