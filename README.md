@@ -327,6 +327,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [3838-weighted-word-mapping](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Hard/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Recursion
@@ -358,6 +359,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/ankit485803/CP_LeetHub/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -693,6 +695,7 @@ Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 | [3875-construct-uniform-parity-array-i](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Medium/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Hard/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/ankit485803/CP_LeetHub/tree/main/C++/Easy/3894-traffic-signal-color/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
